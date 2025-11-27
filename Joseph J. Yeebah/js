@@ -1,0 +1,33 @@
+// ===== MODAL POPUP =====
+const profilePhoto = document.getElementById("profilePhoto");
+const modal = document.getElementById("modal");
+const closeModal = document.getElementById("closeModal");
+
+if (profilePhoto) {
+    profilePhoto.addEventListener("click", () => modal && (modal.style.display = "block"));
+}
+
+if (closeModal) {
+    closeModal.addEventListener("click", () => modal && (modal.style.display = "none"));
+}
+
+window.addEventListener("click", (event) => {
+    if (modal && event.target === modal) modal.style.display = "none";
+});
+
+// ===== CONTACT FORM CONFIRMATION =====
+const form = document.getElementById("contactForm");
+
+if (form) {
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
+        const confirmSubmit = confirm("Are you sure you want to submit this form?");
+        if (confirmSubmit) {
+            // If you want the browser to submit normally:
+            form.submit();
+            // OR if you want JS submission, send via fetch(), then on success: form.reset()
+        } else {
+            // keep form data intact
+        }
+    });
+}

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Joseph Portfolio — Home</title>
+
+    <!-- Fonts & Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <script src="https://kit.fontawesome.com/a2d9b2f3b1.js" crossorigin="anonymous"></script>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <header class="header">
+        <div class="brand">
+            <h1 class="brand-title">My Portfolio</h1>
+        </div>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="contact.html" class="nav-link">Contact</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div class="hero-left">
+                <h2 class="hero-title">Hello — I'm JOHN a Designer & Developer</h2>
+                <p class="hero-sub">I build animated, responsive interfaces using CSS Grid, Flexbox and JS.</p>
+                <p><a class="button" href="about.html">Learn more</a></p>
+            </div>
+            <div class="hero-right">
+                <!-- profile photo trigger -->
+                <img id="profilePhoto" src="IMG-20250925-WA0012.jpg" alt="Profile" class="profile-photo" />
+            </div>
+        </section>
+
+        <section class="projects">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <h3>Project one</h3>
+                    <p>Interactive UI built with CSS Grid and animations.</p>
+                    <a class="button" href="#">View</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Project Two</h3>
+                    <p>Responsive landing page with micro-interactions.</p>
+                    <a class="button" href="#">View</a>
+                </article>
+
+                <article class="project-card">
+                    <h3>Project Three</h3>
+                    <p>Animated data visualizations with accessible UX.</p>
+                    <a class="button" href="#">View</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="skills">
+            <h2>Skills</h2>
+            <div class="skills-list">
+                <div class="skill">
+                    <i class="fa-solid fa-code fa-2x"></i>
+                    <span>HTML & CSS</span>
+                </div>
+                <div class="skill">
+                    <i class="fa-solid fa-paint-brush fa-2x"></i>
+                    <span>Design & Motion</span>
+                </div>
+                <div class="skill">
+                    <i class="fa-solid fa-bolt fa-2x"></i>
+                    <span>JavaScript</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2025 — My Portfolio</p>
+    </footer>
+
+    <!-- Profile modal (click photo to open) -->
+    <div id="modal" class="modal" aria-hidden="true">
+        <div class="modal-content">
+            <button id="closeModal" class="modal-close" data-close>&times;</button>
+            <h3>About Me</h3>
+            <p>More details about the designer/developer, experience, and interests. Add links to GitHub and social media here.</p>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Contact — Joseph J. Yeebah</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <header class="header">
+    <div class="brand"><h1 class="brand-title">My Portfolio</h1></div>
+    <nav class="nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="about.html" class="nav-link">About</a>
+      <a href="contact.html" class="nav-link active">Contact</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="contact">
+      <h2>Contact Me</h2>
+      <p>Send a message and I’ll reply as soon as I can.</p>
+      <form id="contactForm" class="contact-form" method="POST" action="#">
+        <label>
+          Name
+          <input name="name" type="text" required placeholder="Your name"/>
+        </label>
+        <label>
+          Email
+          <input name="email" type="email" required placeholder="you@example.com"/>
+        </label>
+        <label>
+          Message
+          <textarea name="message" rows="6" required placeholder="Write a message..."></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="button primary">Send</button>
+          <button type="reset" class="button">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><p>© 2025 Joseph J. Yeebah</p></footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
